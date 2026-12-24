@@ -54,7 +54,7 @@ For most VMD → Skyrim character animations:
 
 | Stage | Recommended default |
 |---|---|
-| MMD source import/evaluation | [MMD Tools 4.5.13](https://extensions.blender.org/add-ons/mmd-tools/) on a documented Blender 4.2–5.1 setup |
+| MMD source import/evaluation | [MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md) on documented Blender 4.2–5.2; [Extension distribution](https://extensions.blender.org/add-ons/mmd-tools/); qualify overlapping 5.2 with PyNifly 30.4.0 ([December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md)) |
 | Source diagnostics | [Finekit VMD tools](https://www.finekit.co.jp/base/index2e.html) |
 | Fidelity fallback | [MMDBridge maintained fork](https://github.com/rintrint/mmdbridge) |
 | Skyrim skeleton/HKX | [PyNifly](https://github.com/BadDogSkyrim/PyNifly) |

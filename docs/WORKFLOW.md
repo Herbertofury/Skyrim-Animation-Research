@@ -11,7 +11,7 @@ Use Finekit VMD Checker or direct MMD inspection to determine where the motion a
 Finekit: https://www.finekit.co.jp/base/index2e.html
 
 ## 3. Import in a current MMD stack
-Use **MMD Tools 4.5.13**. Its current README documents Blender **4.2–5.1** for the v4.x line. Blender 5.2 LTS is current and PyNifly supports it, but MMD Tools does not yet explicitly document 5.2 compatibility.
+[MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md) documents Blender **4.2–5.2**; [PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md) requires Blender **4.4+** for animation. Blender 5.2 LTS is a documented overlapping candidate, not a proven complete pipeline. Retain the known-good environment or split-stage fallback until evaluated motion and fresh HKX round-trip pass. See [dated evidence](2026-12-24-BLENDER-COMPATIBILITY.md).
 
 MMD Tools: https://extensions.blender.org/add-ons/mmd-tools/
 Source: https://github.com/MMD-Blender/blender_mmd_tools
@@ -60,7 +60,7 @@ Bake the **visual/evaluated target**, not raw source F-curves. Bake location + r
 
 ## 11. Export directly to HKX
 Prefer a modern native HKX path:
-- PyNifly 28.x: https://github.com/BadDogSkyrim/PyNifly
+- PyNifly project (reviewed 30.4.0 candidate): https://github.com/BadDogSkyrim/PyNifly
 - Current blender-hkx fork used by modern Skyrim rigs: https://github.com/beefclot/blender-hkx
 
 For ordinary character animations there is no reason to insert a mandatory `HKX → KF → HKX` conversion stage.

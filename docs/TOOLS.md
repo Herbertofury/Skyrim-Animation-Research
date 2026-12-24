@@ -1,5 +1,7 @@
 # Skyrim Animation Tool Catalog — 2026
 
+**Historical August 21 catalog:** version rows remain the original reviewed snapshot. For newer compatibility evidence, see [December 24 compatibility review](2026-12-24-BLENDER-COMPATIBILITY.md); the canonical Sheet has not been refreshed.
+
 This page is the human-readable index. The canonical sortable capability matrix is the live Google Sheet:
 
 https://docs.google.com/spreadsheets/d/1MUrse5aUj5M0rMvXXrrnfWCtp66WWrjiwWxo1fFaHHY/edit

@@ -1,5 +1,7 @@
 # Skyrim Animation Research Wiki
 
+**Compatibility correction (2026-12-24):** [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md). Source-documented overlap, not installed-tool acceptance.
+
 **Dated addendum:** [[Skyrim tooling, licenses and integration research (2026-11-14)|Skyrim-Tooling-and-Integration]]. Research evidence only, not installed-tool or native acceptance.
 
 > **2026 modern workflow hub for Skyrim animation authoring, VMD/MMD conversion, HKX, Blender rigs, annotations, root motion, OAR, Pandora, paired animations, combat, creatures, cinematics, and legacy rescue.**
@@ -51,11 +53,11 @@ The safe order is:
 
 ### Authoring / source
 - **[Blender 5.2 LTS](https://www.blender.org/download/releases/5-2/)** — current LTS DCC.
-- **[MMD Tools 4.5.13](https://extensions.blender.org/add-ons/mmd-tools/)** — core PMX/PMD/VMD/VPD importer. Current README explicitly documents Blender **4.2–5.1**, so use 5.1 for the conservative MMD stage.
+- **[MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md)** — core PMX/PMD/VMD/VPD importer; documented Blender 4.2–5.2. [Extension distribution](https://extensions.blender.org/add-ons/mmd-tools/).
 - **[Finekit tools](https://www.finekit.co.jp/base/index2e.html)** — excellent VMD preflight, cleanup, bake, retarget, and Center/Mother diagnostics.
 
 ### Skyrim / HKX
-- **[PyNifly 28.0.0](https://github.com/BadDogSkyrim/PyNifly)** — core native Skyrim HKX/NIF Blender path; supports Blender 5.2.
+- **[PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md)** — core Skyrim HKX/NIF Blender path; animation requires Blender 4.4+, so 5.2 is a shared candidate; preserve proven setups until round-trip acceptance. [Project repository](https://github.com/BadDogSkyrim/PyNifly).
 - **[Coach's Enhanced Blender Animation Rigs](https://www.nexusmods.com/skyrimspecialedition/mods/148736)** / **[NickNak Rigs](https://www.nexusmods.com/skyrimspecialedition/mods/118525)** / **[RigifyRig](https://www.nexusmods.com/skyrimspecialedition/mods/180970)** — current control-rig options.
 - **[HKX_View / HKX_Edit](https://www.patreon.com/SmoothAanimation/posts/animation-tool-162933184)** — modern final HKX inspection/editing.
 - **[serde-hkx / hkxc](https://github.com/SARDONYX-sard/serde-hkx)** — modern low-level HKX conversion and structural debugging.

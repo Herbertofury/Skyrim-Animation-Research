@@ -43,10 +43,7 @@ https://extensions.blender.org/add-ons/mmd-tools/
 Source:
 https://github.com/MMD-Blender/blender_mmd_tools
 
-Current research snapshot:
-- MMD Tools **4.5.13**
-- current v4.x README explicitly documents Blender **4.2–5.1**
-- Blender 5.2 LTS is newer, but do not call 5.2 officially documented for MMD Tools until the project does
+[MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md) documents Blender **4.2–5.2**; [PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md) requires Blender **4.4+** for animation. Blender 5.2 LTS is a documented overlapping candidate, not a proven complete pipeline. Retain the known-good environment or split-stage fallback until evaluated motion and fresh HKX round-trip pass. See [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md).
 
 ### Import discipline
 

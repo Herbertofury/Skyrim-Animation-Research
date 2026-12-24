@@ -4,15 +4,15 @@ Build the smallest clean toolchain that supports your workflow. Do **not** insta
 
 ## Recommended Blender strategy
 
-### Conservative one-version setup
-Use **Blender 5.1** for the MMD stage because MMD Tools 4.5.13 currently documents Blender **4.2–5.1** for the current v4.x line.
+### Single-version candidate and conservative fallback
+[MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md) documents Blender **4.2–5.2**; [PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md) requires Blender **4.4+** for animation. Blender 5.2 LTS is a documented overlapping candidate, not a proven complete pipeline. Retain the known-good environment or split-stage fallback until evaluated motion and fresh HKX round-trip pass. See [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md).
 
 - Blender releases: https://www.blender.org/download/releases/
 - MMD Tools extension: https://extensions.blender.org/add-ons/mmd-tools/
 - MMD Tools source: https://github.com/MMD-Blender/blender_mmd_tools
 
 ### Advanced dual-version setup
-If you want the newest PyNifly/Blender features while keeping conservative MMD compatibility:
+If a rig/add-on fails on Blender 5.2, retain the known-good MMD environment and use split stages only if both sides pass their gates:
 
 1. Use Blender **5.1** for MMD import/evaluation/cleanup.
 2. Save the proven/baked target scene.
@@ -20,9 +20,9 @@ If you want the newest PyNifly/Blender features while keeping conservative MMD c
 
 Blender 5.2 LTS: https://www.blender.org/download/releases/5-2/
 
-PyNifly 28.x supports Blender 5.2: https://github.com/BadDogSkyrim/PyNifly
+PyNifly's [30.4.0 animation guide](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/ANIMATIONS.md) preserves the matching HKX skeleton requirement.
 
-> Do not claim MMD Tools 5.2 compatibility as officially documented until its compatibility table explicitly lists it.
+> Source documentation is not proof of combined installation, evaluated MMD fidelity or native Skyrim runtime acceptance.
 
 ---
 

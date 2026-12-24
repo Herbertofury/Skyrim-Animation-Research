@@ -1,5 +1,7 @@
 # Skyrim Animation Research — 2026
 
+**Current compatibility correction (2026-12-24):** [Blender / MMD Tools / PyNifly](docs/2026-12-24-BLENDER-COMPATIBILITY.md). Source evidence only.
+
 **New dated addendum:** [Skyrim creation, management, repair and integration research (2026-11-14)](docs/2026-11-14-SKYRIM-TOOLING.md). Primary-source review only; historical catalog counts and native acceptance are unchanged.
 
 A current research hub for **MMD/VMD → Blender → Skyrim HKX** animation workflows, plus modern Skyrim animation authoring, annotations, root motion, paired animations, behaviors, runtime deployment, creature/cinematic tooling, troubleshooting, and legacy migration.
@@ -13,7 +15,7 @@ A current research hub for **MMD/VMD → Blender → Skyrim HKX** animation work
 ## Best current VMD → Skyrim workflow
 
 1. **Preflight the VMD** — inspect which MMD bones/morphs actually carry motion, especially Center, Groove, Waist and Mother/All Parent.
-2. **Use a documented MMD-compatible Blender stack** — MMD Tools 4.5.13 currently documents Blender **4.2–5.1**. Blender 5.2 LTS is current and PyNifly supports it, but MMD Tools' README does not yet explicitly list 5.2.
+2. **Use a documented MMD-compatible Blender stack** — [MMD Tools 4.5.14](https://github.com/MMD-Blender/blender_mmd_tools/blob/f1d8a98db5e185cfa73c9b8a8a67fa42d9eb4b14/README.md) documents Blender **4.2–5.2**; [PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md) requires Blender **4.4+** for animation. Blender 5.2 LTS is a documented overlapping candidate, not a proven complete pipeline. Retain the known-good environment or split-stage fallback until evaluated motion and fresh HKX round-trip pass.
 3. **Preserve MMD evaluation fidelity** — if Blender's IK/physics differs, use MMDBridge or a dense/evaluated bake rather than manually guessing corrections.
 4. **Retarget the evaluated motion** to the Skyrim target/control rig. Do not map raw VMD curves blindly when Center/Groove/waist layering is involved.
 5. **Import the actual Skyrim `skeleton.hkx`** for correct Havok bone ordering/binding.
@@ -60,8 +62,7 @@ See **[docs/2026-08-21-RESCAN.md](docs/2026-08-21-RESCAN.md)** for sources and d
 
 ## Important compatibility notes
 
-- **MMD Tools 4.5.13:** official README currently documents **Blender 4.2–5.1** for v4.x.
-- **Blender 5.2 LTS:** current Blender LTS and supported by PyNifly 28.0.0; treat MMD Tools 5.2 compatibility as not yet explicitly documented.
+- **MMD Tools 4.5.14 / PyNifly 30.4.0:** source-documented Blender 5.2 LTS overlap; combined validation remains required.
 - **PyNifly:** use the real `skeleton.hkx` rather than only `skeleton.nif` when authoring/exporting animations.
 - **MMD IK:** Blender's IK solver can differ from MMD; source evaluation fidelity must be solved before Skyrim retargeting.
 - **ConvertUI/KF:** preserved only for legacy compatibility. A modern Blender/PyNifly path avoids this fragile conversion chain.
