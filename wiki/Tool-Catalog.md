@@ -1,5 +1,7 @@
 # Tool Catalog — Ranked 2026 Skyrim Animation Ecosystem
 
+**Historical August 21 catalog:** version rows remain the original reviewed snapshot. For newer compatibility evidence, see [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md); the canonical Sheet has not been refreshed.
+
 **Canonical sortable capability matrix:** https://docs.google.com/spreadsheets/d/1MUrse5aUj5M0rMvXXrrnfWCtp66WWrjiwWxo1fFaHHY/edit
 
 The research database contains **75 tools/resources**. This page is the guided human-readable catalog.

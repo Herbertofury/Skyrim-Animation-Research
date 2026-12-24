@@ -9,9 +9,9 @@
 | Question | Default answer |
 |---|---|
 | Best VMD importer | MMD Tools |
-| Blender version for conservative MMD Tools 4.5.13 use | 5.1 (README currently documents 4.2–5.1) |
+| Blender version for MMD Tools 4.5.14 + PyNifly 30.4.0 | 5.2 LTS candidate; retain known-good 5.1 or split stages until validated ([December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md)) |
 | Current Blender LTS | 5.2 LTS |
-| Best core Skyrim HKX Blender path | PyNifly 28.x |
+| Best core Skyrim HKX Blender path | PyNifly 30.4.0 candidate; animation requires Blender 4.4+ |
 | Use skeleton.nif or skeleton.hkx for animation binding? | `skeleton.hkx` |
 | Default animation FPS | 30 FPS unless the source/workflow intentionally needs another rate |
 | Default simple deployment | OAR |

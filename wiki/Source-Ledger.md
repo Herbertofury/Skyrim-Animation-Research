@@ -1,5 +1,7 @@
 # Source Ledger
 
+**Historical August 21 catalog:** version rows remain the original reviewed snapshot. For newer compatibility evidence, see [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md); the canonical Sheet has not been refreshed.
+
 **Verified research snapshot:** August 21, 2026  
 **Canonical exhaustive ledger:** 69 entries in the live sortable Sheet  
 https://docs.google.com/spreadsheets/d/1MUrse5aUj5M0rMvXXrrnfWCtp66WWrjiwWxo1fFaHHY/edit

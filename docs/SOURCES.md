@@ -1,5 +1,7 @@
 # Source Ledger — Skyrim Animation Research
 
+**Historical August 21 catalog:** version rows remain the original reviewed snapshot. For newer compatibility evidence, see [December 24 compatibility review](2026-12-24-BLENDER-COMPATIBILITY.md); the canonical Sheet has not been refreshed.
+
 Verified research snapshot: **2026-08-21**  
 Canonical exhaustive source ledger: **69 entries** in the live Google Sheet:  
 https://docs.google.com/spreadsheets/d/1MUrse5aUj5M0rMvXXrrnfWCtp66WWrjiwWxo1fFaHHY/edit

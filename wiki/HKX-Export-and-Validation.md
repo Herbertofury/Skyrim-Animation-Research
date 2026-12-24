@@ -10,7 +10,7 @@ https://github.com/BadDogSkyrim/PyNifly
 Animation guide:
 https://github.com/BadDogSkyrim/PyNifly/blob/main/ANIMATIONS.md
 
-Research snapshot: **PyNifly 28.0.0**, July 17 2026, with Blender 5.2 support.
+Historical snapshot: **PyNifly 28.0.0**, July 17 2026, with Blender 5.2 support. [PyNifly 30.4.0](https://github.com/BadDogSkyrim/PyNifly/blob/17b9b88ae788944b032c497a8113b7666865f79f/README.md) documents animation import/export with Blender 4.4+; the combined rig and HKX round-trip remain untested. [December 24 compatibility review](https://github.com/Herbertofury/Skyrim-Animation-Research/blob/main/docs/2026-12-24-BLENDER-COMPATIBILITY.md).
 
 Recommended use:
 1. import the target `skeleton.hkx`
