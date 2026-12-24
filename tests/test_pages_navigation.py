@@ -61,6 +61,20 @@ class NavigationTests(unittest.TestCase):
         self.assertEqual(self.page.main.get("id"), "main")
         self.assertEqual(self.page.main.get("tabindex"), "-1")
 
+    def test_dated_review_links_keep_historical_catalog_context(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        catalog = (ROOT / "docs/TOOLS.md").read_text(encoding="utf-8")
+        for name in ("2026-12-24-BLENDER-COMPATIBILITY.md",
+                     "2026-12-24-RUNTIME-TOOL-RELEASES.md"):
+            with self.subTest(review=name):
+                self.assertTrue((ROOT / "docs" / name).is_file())
+                self.assertIn("(docs/" + name + ")", readme)
+                self.assertIn("(" + name + ")", catalog)
+        self.assertIn("Historical August 21 catalog", catalog)
+        self.assertIn("Pandora Behaviour Engine Plus 4.4.0-beta", catalog)
+        self.assertIn("Open Animation Replacer 3.2.0", catalog)
+        self.assertIn("Research snapshot:** 2026-08-21", readme)
+
 
 if __name__ == "__main__":
     unittest.main()

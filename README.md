@@ -1,5 +1,7 @@
 # Skyrim Animation Research — 2026
 
+**Runtime-tool source update (2026-12-24):** [Pandora / CrashLogger / OAR](docs/2026-12-24-RUNTIME-TOOL-RELEASES.md). Publisher metadata and pinned source only; no installed runtime verification.
+
 **Current compatibility correction (2026-12-24):** [Blender / MMD Tools / PyNifly](docs/2026-12-24-BLENDER-COMPATIBILITY.md). Source evidence only.
 
 **New dated addendum:** [Skyrim creation, management, repair and integration research (2026-11-14)](docs/2026-11-14-SKYRIM-TOOLING.md). Primary-source review only; historical catalog counts and native acceptance are unchanged.
