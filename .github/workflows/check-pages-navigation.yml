@@ -6,6 +6,7 @@ on:
       - 'docs/index.html'
       - 'wiki/**'
       - 'tests/test_pages_navigation.py'
+      - 'tests/pages_search_browser.py'
       - '.github/workflows/check-pages-navigation.yml'
   push:
     branches: [main]
@@ -13,6 +14,7 @@ on:
       - 'docs/index.html'
       - 'wiki/**'
       - 'tests/test_pages_navigation.py'
+      - 'tests/pages_search_browser.py'
       - '.github/workflows/check-pages-navigation.yml'
 
 permissions:
@@ -27,3 +29,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -B -m unittest discover -s tests -v
+      - name: Exercise actual offline research search in Chromium
+        run: |
+          python -m pip install playwright==1.62.0
+          python -m playwright install --with-deps chromium
+          python -B tests/pages_search_browser.py
